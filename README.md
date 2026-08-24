@@ -3,7 +3,7 @@ this is my [strawpage](https://onetabicat.straw.page) its mainly 4 twitter tho ;
 
 im 16 dont b weird with me ok thanks
 
-im not super talkative but i love cuddles pelase cuddle with me i have touch comfort or watever its called
+im not super talkative but i love cuddles
 
 also im afk/offtab a lot i promise im not trying 2 ignore u
 
