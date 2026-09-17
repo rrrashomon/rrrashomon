@@ -14,4 +14,6 @@ i have memory issues and dont know who a lot of the people on my friendslist are
 ![](https://komarev.com/ghpvc/?username=rrrashomon&color=c90000&style=flat&label=꒰𝄞&base=1500)
 
 
-im not making hthis pretty im so f*cking sorry.
+im not making hthis pretty im so f*cking sorry
+
+semi inactive #Sowwy ive been very busy
