@@ -5,7 +5,7 @@ im 16 dont b weird with me ok thanks
 
 im not super talkative but i LOVE cuddles
 
-also im afk/offtab a lot i promise im not trying 2 ignore u
+im afk/offtab a lot i promise im not trying 2 ignore u
 
 huge queens of the stone age & nine inch nails fan
 
