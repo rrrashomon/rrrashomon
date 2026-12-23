@@ -16,3 +16,5 @@ i have memory issues and dont know who a lot of the people on my friendslist are
 
 im not making hthis pretty im so f*cking sorry
 like im SO sorry im SO sorry for being inactive im SO SORRY. im lowk sick of pony town im .JYST SO SORRY. and im like. not online that much at all anymore IM S SORRY.
+
+if u wanna be friends id recommend u add me on insta
