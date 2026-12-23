@@ -1,1 +1,1 @@
-im inactive as Fuuuuuck add me on insta or twt if u wanna be friends ok. pick ur poison. Thx
+im inactive as fuuuuuck add me on insta or twt if u wanna be friends ok. pick ur poison. Thx
